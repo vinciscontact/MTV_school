@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curriculum | M.T.V. Matric Higher Secondary School</title>
+<link rel="icon" href="MTV School/MTV logo.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .class-card {
+    background: white; border-radius: 18px; padding: 30px;
+    border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+    transition: transform .3s var(--t);
+    position: relative; overflow: hidden;
+  }
+  .class-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+  .class-card::before {
+    content: ""; position: absolute; top: 0; right: 0; width: 120px; height: 120px;
+    background: radial-gradient(circle, var(--gold-200), transparent 70%);
+    border-radius: 50%; transform: translate(40%, -40%);
+  }
+  .class-tag {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    font-size: .75rem; font-weight: 700; letter-spacing: .1em;
+    text-transform: uppercase; background: var(--navy-900); color: white;
+    margin-bottom: 10px;
+  }
+  .ec-grid {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px;
+  }
+  @media (max-width:900px) { .ec-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width:500px) { .ec-grid { grid-template-columns: repeat(2, 1fr); } }
+  .ec-card {
+    background: white; padding: 24px 14px; border-radius: 14px;
+    text-align: center; border: 1px solid var(--line);
+    transition: all .3s var(--t);
+  }
+  .ec-card:hover {
+    transform: translateY(-6px) rotate(-2deg);
+    background: linear-gradient(135deg, var(--gold-500), var(--gold-700));
+    color: var(--navy-900);
+    box-shadow: var(--shadow);
+  }
+  .ec-card .em {
+    width: 56px; height: 56px; border-radius: 14px; margin: 0 auto 12px;
+    background: var(--gold-200); display: grid; place-items: center;
+    font-family: 'Fraunces', serif; font-weight: 800; font-size: 1.4rem;
+    color: var(--gold-700); transition: all .3s var(--t);
+  }
+  .ec-card:hover .em { background: var(--navy-900); color: var(--gold-300); }
+  .ec-card h3 { font-size: 1rem; margin: 0; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="tb-left"><span><i class="tbi tbi-loc"></i>MTV Nagar, Varatanapalli-Kuppam Road, Krishnagiri - 635120</span></div>
+    <div class="tb-right"><span><i class="tbi tbi-phone"></i>04343-292355</span><span><i class="tbi tbi-mail"></i><a href="mailto:mtvkri@gmail.com">mtvkri@gmail.com</a></span></div>
+  </div>
+</div>
+
+<div class="nav-wrap">
+  <nav class="nav">
+    <a class="brand" href="index.html"><img src="MTV School/MTV logo.png" alt="MTV"><div class="brand-text"><div class="b1">M.T.V. Matric Higher Secondary School</div><div class="b2">Motivation • Target • Victory</div></div></a>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academic.html">Academic</a></li>
+      <li><a href="facility.html">Facility</a></li>
+      <li><a href="curriculum.html" class="active">Curriculum</a></li>
+      <li><a href="admission.html">Admission</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <details class="mobile-toggle">
+      <summary>☰ Menu</summary>
+      <ul class="m-menu">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="academic.html">Academic</a></li><li><a href="facility.html">Facility</a></li><li><a href="curriculum.html">Curriculum</a></li><li><a href="admission.html">Admission</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+    </details>
+  </nav>
+</div>
+
+<header class="banner">
+  <div class="banner-slides s4">
+    <div class="b-slide" style="background-image:url('MTV School/infrastructure/hero sections/5.jpeg')"></div>
+    <div class="b-slide" style="background-image:url('MTV School/infrastructure/hero sections/7.jpeg')"></div>
+    <div class="b-slide" style="background-image:url('MTV School/infrastructure/hero sections/9.jpeg')"></div>
+    <div class="b-slide" style="background-image:url('MTV School/infrastructure/hero sections/11.jpeg')"></div>
+  </div>
+  <div class="pattern"></div>
+  <div class="ring"></div>
+  <div class="container reveal">
+    <span class="kicker on-dark">Curriculum</span>
+    <h1>Subjects, Streams<br>& Co-Curriculars.</h1>
+    <div class="crumbs"><a href="index.html">Home</a> &raquo; Curriculum</div>
+  </div>
+</header>
+
+<!-- MEDIUM -->
+<section class="bg-cream">
+  <div class="container">
+    <div class="s-head">
+      <span class="kicker">Medium of Instruction</span>
+      <h2>English Medium · Strong Foundations.</h2>
+      <p>All subjects across LKG to XII are taught in English. Higher Secondary students may also opt for Tamil medium across Groups I–IV.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SUBJECTS BY CLASS -->
+<section class="bg-paper" style="padding-top:0;">
+  <div class="container">
+    <div class="grid-2">
+      <div class="class-card">
+        <div class="class-tag">Pre-Primary</div>
+        <h2>LKG & UKG</h2>
+        <p style="color:var(--muted);">Early years foundation — playful, audio-visual learning.</p>
+        <div class="tbl-wrap mt-3">
+          <table class="subj">
+            <tbody>
+              <tr><td>1</td><td>Tamil</td></tr>
+              <tr><td>2</td><td>English Literacy</td></tr>
+              <tr><td>3</td><td>Numeracy</td></tr>
+              <tr><td>4</td><td>Understanding Our World</td></tr>
+              <tr><td>5</td><td>Rhymes</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="class-card">
+        <div class="class-tag">Primary</div>
+        <h2>Standard I to III</h2>
+        <p style="color:var(--muted);">Reading, writing and arithmetic mastery.</p>
+        <div class="tbl-wrap mt-3">
+          <table class="subj">
+            <tbody>
+              <tr><td>1</td><td>Tamil</td></tr>
+              <tr><td>2</td><td>English Literacy</td></tr>
+              <tr><td>3</td><td>Propel Math</td></tr>
+              <tr><td>4</td><td>Understanding Our World</td></tr>
+              <tr><td>5</td><td>Computer</td></tr>
+              <tr><td>6</td><td>Hindi</td></tr>
+              <tr><td>7</td><td>General Knowledge</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="class-card">
+        <div class="class-tag">Late Primary</div>
+        <h2>Standard IV to V</h2>
+        <p style="color:var(--muted);">Adding Social Studies to the foundation.</p>
+        <div class="tbl-wrap mt-3">
+          <table class="subj">
+            <tbody>
+              <tr><td>1</td><td>Tamil</td></tr>
+              <tr><td>2</td><td>English Literacy</td></tr>
+              <tr><td>3</td><td>Propel Math</td></tr>
+              <tr><td>4</td><td>Understanding Our World</td></tr>
+              <tr><td>5</td><td>Social</td></tr>
+              <tr><td>6</td><td>Computer</td></tr>
+              <tr><td>7</td><td>Hindi</td></tr>
+              <tr><td>8</td><td>General Knowledge</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="class-card">
+        <div class="class-tag">Middle School</div>
+        <h2>Standard VI to VIII</h2>
+        <p style="color:var(--muted);">Subject specialisation begins.</p>
+        <div class="tbl-wrap mt-3">
+          <table class="subj">
+            <tbody>
+              <tr><td>1</td><td>Tamil</td></tr>
+              <tr><td>2</td><td>English</td></tr>
+              <tr><td>3</td><td>Mathematics</td></tr>
+              <tr><td>4</td><td>Science</td></tr>
+              <tr><td>5</td><td>Social Science</td></tr>
+              <tr><td>6</td><td>General Knowledge</td></tr>
+              <tr><td>7</td><td>Computer</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="class-card" style="grid-column:1/-1;">
+        <div class="class-tag">Secondary</div>
+        <h2>Standard IX & X</h2>
+        <p style="color:var(--muted);">Preparation for the Class X Public Examination.</p>
+        <div class="tbl-wrap mt-3">
+          <table class="subj">
+            <tbody>
+              <tr><td>1</td><td>Tamil</td></tr>
+              <tr><td>2</td><td>English</td></tr>
+              <tr><td>3</td><td>Mathematics</td></tr>
+              <tr><td>4</td><td>Science</td></tr>
+              <tr><td>5</td><td>Social Science</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- XI XII STREAMS -->
+<section class="bg-cream">
+  <div class="container">
+    <div class="s-head">
+      <span class="kicker">Higher Secondary</span>
+      <h2>Standard XI & XII — Choose Your Stream.</h2>
+      <p>Four academic groups, each available in both English and Tamil medium.</p>
+    </div>
+    <div class="bento" style="grid-auto-rows:auto;">
+      <div class="b-cell big" style="background:linear-gradient(135deg, var(--navy-900), var(--navy-700)); color:white;">
+        <div>
+          <span class="kicker on-dark">Group I</span>
+          <h3 class="mt-3" style="color:white;">Bio–Maths</h3>
+          <p style="color:#d8dde8;">For students aiming at medicine, biotechnology and life sciences.</p>
+        </div>
+        <ul class="dotlist" style="color:white;">
+          <li style="color:#d8dde8;">Tamil · English · Mathematics</li>
+          <li style="color:#d8dde8;">Physics · Chemistry · Biology</li>
+        </ul>
+      </div>
+      <div class="b-cell" style="grid-column:span 2;">
+        <span class="kicker">Group II</span>
+        <h3 class="mt-2">Computer Science</h3>
+        <p>Tamil · English · Mathematics · Physics · Chemistry · Computer Science</p>
+      </div>
+      <div class="b-cell" style="grid-column:span 2;">
+        <span class="kicker">Group III</span>
+        <h3 class="mt-2">Commerce</h3>
+        <p>Tamil · English · Economics · Accounts · Commerce · Computer Application</p>
+      </div>
+      <div class="b-cell big" style="background:linear-gradient(135deg, var(--gold-500), var(--gold-700)); color:var(--navy-900);">
+        <div>
+          <span class="kicker" style="background:var(--navy-900); color:var(--gold-300); border-color:var(--navy-700);">Group IV</span>
+          <h3 class="mt-3" style="color:var(--navy-900);">Pure Science</h3>
+          <p style="color:rgba(5,13,31,.8);">For students aiming at agriculture, pharmacy, biotechnology and pure biology.</p>
+        </div>
+        <ul class="dotlist" style="color:var(--navy-900);">
+          <li>Tamil · English</li>
+          <li>Physics · Chemistry · Botany · Zoology</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXTRACURRICULAR -->
+<section class="bg-warm">
+  <div class="container">
+    <div class="s-head">
+      <span class="kicker">Beyond Books</span>
+      <h2>Extracurricular Activities.</h2>
+      <p>An all-round education means developing the body and mind alongside the syllabus.</p>
+    </div>
+    <div class="ec-grid">
+      <div class="ec-card"><div class="em">SI</div><h3>Silambam</h3></div>
+      <div class="ec-card"><div class="em">KA</div><h3>Karate</h3></div>
+      <div class="ec-card"><div class="em">DA</div><h3>Dance</h3></div>
+      <div class="ec-card"><div class="em">YO</div><h3>Yoga</h3></div>
+      <div class="ec-card"><div class="em">CH</div><h3>Chess</h3></div>
+      <div class="ec-card"><div class="em">CR</div><h3>Carrom</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCIPLINE -->
+<section class="bg-cream">
+  <div class="container">
+    <div class="s-head">
+      <span class="kicker">Discipline Code</span>
+      <h2>Building Character<br>Alongside Knowledge.</h2>
+      <p>Our discipline code reflects the values we expect every MTV student to embody.</p>
+    </div>
+    <div class="grid-2" style="max-width:1000px; margin:0 auto;">
+      <ul class="checklist">
+        <li>Come to school in clean and neat uniform.</li>
+        <li>Maintain discipline inside the campus and classroom.</li>
+        <li>Student ID Card is compulsory inside the campus.</li>
+        <li>Good behaviour and discipline at all times.</li>
+        <li>Hair must be neat, clean and of one natural colour.</li>
+        <li>Keep your surroundings clean.</li>
+      </ul>
+      <ul class="checklist">
+        <li>Speak English within the campus.</li>
+        <li>Attend all evaluations without fail.</li>
+        <li>No physical violence with fellow students.</li>
+        <li>Do not damage school property.</li>
+        <li>No absence without prior teacher permission.</li>
+        <li>Maintain silence in corridors and follow the queue.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="brand-foot"><img src="MTV School/MTV logo.png" alt="MTV"><div><div class="b1">M.T.V. Matric Higher Secondary School</div><div class="b2">Motivation • Target • Victory</div></div></div>
+        <p>Established 1994 under MTV Trust. Three decades of academic excellence and value-based education.</p>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="academic.html">Academic</a></li><li><a href="facility.html">Facility</a></li><li><a href="curriculum.html">Curriculum</a></li><li><a href="admission.html">Admission</a></li></ul></div>
+      <div><h4>More</h4><ul><li><a href="gallery.html">Gallery</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h4>Contact</h4><p>MTV Nagar, Varatanapalli-Kuppam Road, Krishnagiri - 635120</p><p><i class="tbi tbi-phone"></i>04343-292355<br><i class="tbi tbi-mobile"></i>9442733345, 9787097534</p><p><i class="tbi tbi-mail"></i><a href="mailto:mtvkri@gmail.com">mtvkri@gmail.com</a><br><i class="tbi tbi-mail"></i><a href="mailto:Principal@mtvschool.com">Principal@mtvschool.com</a><br><i class="tbi tbi-mail"></i><a href="mailto:Admissions@mtvschool.com">Admissions@mtvschool.com</a></p></div>
+    </div>
+    <div class="foot-bottom"><div>© 1994–2026 M.T.V. Matric Higher Secondary School. All rights reserved.</div><div>Motivation · Target · Victory</div></div>
+  </div>
+</footer>
+
+</body>
+</html>

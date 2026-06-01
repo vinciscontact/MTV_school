@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Careers | M.T.V. Matric Higher Secondary School</title>
+<link rel="icon" href="MTV School/MTV logo.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .job {
+    background: white; padding: 28px; border-radius: 18px;
+    border: 1px solid var(--line); position: relative;
+    transition: transform .3s var(--t), box-shadow .3s var(--t);
+    overflow: hidden;
+  }
+  .job::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--gold-500), var(--gold-300));
+    transform: scaleX(0); transform-origin: left;
+    transition: transform .4s var(--t);
+  }
+  .job:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+  .job:hover::before { transform: scaleX(1); }
+  .job .badge {
+    display: inline-block; padding: 5px 12px; border-radius: 999px;
+    font-size: .7rem; font-weight: 700; letter-spacing: .12em;
+    text-transform: uppercase; background: var(--gold-200); color: var(--gold-700);
+    margin-bottom: 12px;
+  }
+  .job h3 { margin-bottom: 8px; }
+  .job p { color: var(--muted); font-size: .94rem; margin-bottom: 14px; }
+  .job .apply {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--navy-900); font-weight: 700; font-size: .92rem;
+    border-top: 1px solid var(--line); padding-top: 14px; width: 100%;
+  }
+  .job .apply:hover { color: var(--gold-700); }
+  .job .apply::after { content: "→"; transition: transform .2s var(--t); }
+  .job:hover .apply::after { transform: translateX(4px); }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="tb-left"><span><i class="tbi tbi-loc"></i>MTV Nagar, Varatanapalli-Kuppam Road, Krishnagiri - 635120</span></div>
+    <div class="tb-right"><span><i class="tbi tbi-phone"></i>04343-292355</span><span><i class="tbi tbi-mail"></i><a href="mailto:mtvkri@gmail.com">mtvkri@gmail.com</a></span></div>
+  </div>
+</div>
+
+<div class="nav-wrap">
+  <nav class="nav">
+    <a class="brand" href="index.html"><img src="MTV School/MTV logo.png" alt="MTV"><div class="brand-text"><div class="b1">M.T.V. Matric Higher Secondary School</div><div class="b2">Motivation • Target • Victory</div></div></a>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academic.html">Academic</a></li>
+      <li><a href="facility.html">Facility</a></li>
+      <li><a href="curriculum.html">Curriculum</a></li>
+      <li><a href="admission.html">Admission</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="careers.html" class="active">Careers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <details class="mobile-toggle">
+      <summary>☰ Menu</summary>
+      <ul class="m-menu">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="academic.html">Academic</a></li><li><a href="facility.html">Facility</a></li><li><a href="curriculum.html">Curriculum</a></li><li><a href="admission.html">Admission</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+    </details>
+  </nav>
+</div>
+
+<header class="banner">
+  <div class="banner-slides s4">
+    <div class="b-slide" style="background-image:url('MTV School/infrastructure/hero sections/8.jpeg')"></div>
+    <div class="b-slide" style="background-image:url('MTV School/infrastructure/hero sections/3.jpeg')"></div>
+    <div class="b-slide" style="background-image:url('MTV School/infrastructure/hero sections/6.jpeg')"></div>
+    <div class="b-slide" style="background-image:url('MTV School/infrastructure/hero sections/11.jpeg')"></div>
+  </div>
+  <div class="pattern"></div>
+  <div class="ring"></div>
+  <div class="container reveal">
+    <span class="kicker on-dark">Careers</span>
+    <h1>Shape Young Minds<br>at MTV.</h1>
+    <div class="crumbs"><a href="index.html">Home</a> &raquo; Careers</div>
+  </div>
+</header>
+
+<!-- INTRO -->
+<section class="bg-cream">
+  <div class="container">
+    <div class="split-collage">
+      <div>
+        <span class="kicker">Work With Us</span>
+        <h2 class="mt-3">Join Our Family<br>of Educators.</h2>
+        <p class="lead">For three decades, MTV has been a workplace where passionate educators, energetic support staff and dedicated administrators come together to give children the best possible school experience.</p>
+        <p>If you share our values — quality teaching, discipline, compassion and a belief in every child's potential — we'd love to hear from you.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="mailto:mtvkri@gmail.com">Send Your Resume</a>
+          <a class="btn btn-line" href="tel:04343292355"><i class="tbi tbi-phone"></i>04343-292355</a>
+        </div>
+      </div>
+      <div class="collage-stack flip">
+        <img class="c-main" src="MTV School/infrastructure/students assambly/7.jpeg" alt="Students">
+        <img class="c-acc" src="MTV School/infrastructure/classroom/10.jpeg" alt="Classroom">
+        <div class="chip-est">Hiring Now</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN POSITIONS -->
+<section class="bg-paper">
+  <div class="container">
+    <div class="s-head">
+      <span class="kicker">Open Positions</span>
+      <h2>Roles We're Looking to Fill.</h2>
+      <p>Applications are accepted year-round for the roles below. Even when we're not hiring, exceptional CVs are kept on file.</p>
+    </div>
+    <div class="grid-3">
+      <div class="job">
+        <div class="badge">Leadership</div>
+        <h3>Principal</h3>
+        <p>An experienced educational leader to head our institution. Minimum 10 years of teaching experience and prior leadership role preferred.</p>
+        <a class="apply" href="mailto:Principal@mtvschool.com">Apply via Principal@mtvschool.com</a>
+      </div>
+      <div class="job">
+        <div class="badge">Teaching</div>
+        <h3>Subject Teachers — All Subjects</h3>
+        <p>Qualified teachers for English, Tamil, Mathematics, Sciences, Social Science, Computer Science and Commerce. B.Ed. preferred.</p>
+        <a class="apply" href="mailto:mtvkri@gmail.com">Apply via mtvkri@gmail.com</a>
+      </div>
+      <div class="job">
+        <div class="badge">Early Years</div>
+        <h3>Pre-Primary & Primary Teachers</h3>
+        <p>Dedicated educators for LKG to V Standard. Warmth with young children and early-childhood training are essential.</p>
+        <a class="apply" href="mailto:mtvkri@gmail.com">Apply via mtvkri@gmail.com</a>
+      </div>
+      <div class="job">
+        <div class="badge">PE & Sports</div>
+        <h3>Physical Education Instructor</h3>
+        <p>Coaches and PE instructors for athletics, sports and co-curriculars — Silambam, Karate, Yoga, Chess, Carrom.</p>
+        <a class="apply" href="mailto:mtvkri@gmail.com">Apply via mtvkri@gmail.com</a>
+      </div>
+      <div class="job">
+        <div class="badge">Administrative</div>
+        <h3>Administrative Staff</h3>
+        <p>Office administrators, accountants and front-office personnel. Strong communication and basic computer proficiency required.</p>
+        <a class="apply" href="mailto:mtvkri@gmail.com">Apply via mtvkri@gmail.com</a>
+      </div>
+      <div class="job">
+        <div class="badge">Support</div>
+        <h3>Support Staff</h3>
+        <p>Lab assistants, librarians, hostel wardens and transport personnel. Prior experience in an educational setting preferred.</p>
+        <a class="apply" href="mailto:mtvkri@gmail.com">Apply via mtvkri@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY MTV -->
+<section class="bg-cream">
+  <div class="container">
+    <div class="s-head">
+      <span class="kicker">Why MTV</span>
+      <h2>What We Offer Our Team.</h2>
+    </div>
+    <div class="bento">
+      <div class="b-cell big" style="background:linear-gradient(135deg, var(--navy-900), var(--navy-700)); color:white;">
+        <div>
+          <div class="ico" style="background:rgba(255,215,107,.15); color:var(--gold-300);">★</div>
+          <h3 class="mt-3" style="color:white;">A workplace built on respect, growth and stability.</h3>
+          <p style="color:#d8dde8;">30+ years of institutional history, supportive leadership and a real commitment to the people who teach here.</p>
+        </div>
+      </div>
+      <div class="b-cell"><div class="ico">CO</div><h3>Supportive Team</h3><p>Collaborative work environment with mentorship.</p></div>
+      <div class="b-cell"><div class="ico">SC</div><h3>Modern Tools</h3><p>Smart classes, labs and well-equipped infrastructure.</p></div>
+      <div class="b-cell"><div class="ico">H</div><h3>Staff Hostel</h3><p>Hostel accommodation where applicable.</p></div>
+      <div class="b-cell"><div class="ico">PD</div><h3>Skill Building</h3><p>Ongoing professional development for teachers.</p></div>
+      <div class="b-cell"><div class="ico">⏱</div><h3>Clear Timetable</h3><p>Reasonable workload with predictable schedules.</p></div>
+      <div class="b-cell gold"><div class="ico">★</div><h3>Recognition</h3><p>Rewards for performance and dedication.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATION PROCESS -->
+<section class="bg-warm">
+  <div class="container">
+    <div class="grid-2" style="gap:60px; align-items:flex-start;">
+      <div>
+        <span class="kicker">How to Apply</span>
+        <h2 class="mt-3">A Simple Application<br>Process.</h2>
+        <p class="lead">Just five steps from CV to onboarding.</p>
+        <img src="MTV School/infrastructure/students assambly/8.jpeg" alt="Students" style="border-radius:18px; box-shadow:var(--shadow-lg); margin-top:24px;">
+      </div>
+      <div class="timeline">
+        <div class="item"><div class="step">Step 01</div><h3>Prepare Your Resume</h3><p>Include your qualifications, teaching experience, subject specialisations and references.</p></div>
+        <div class="item"><div class="step">Step 02</div><h3>Email Your Application</h3><p>Send your CV and a short cover letter — Principal@mtvschool.com for leadership, mtvkri@gmail.com for all others.</p></div>
+        <div class="item"><div class="step">Step 03</div><h3>Initial Screening</h3><p>Shortlisted candidates are contacted by the school office within two weeks.</p></div>
+        <div class="item"><div class="step">Step 04</div><h3>Demo Class & Interview</h3><p>Teaching candidates take a short demo with our students. Other roles have a panel interview at the campus.</p></div>
+        <div class="item"><div class="step">Step 05</div><h3>Offer & Onboarding</h3><p>Selected candidates receive a formal offer. Onboarding includes a campus tour and orientation.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-navy">
+  <div class="container">
+    <div class="s-head">
+      <span class="kicker on-dark">Get in Touch</span>
+      <h2>Ready to Apply?</h2>
+      <p>We welcome applications from passionate educators throughout the year — even when no specific role is listed.</p>
+    </div>
+    <div class="text-center">
+      <a class="btn btn-primary" href="mailto:mtvkri@gmail.com"><i class="tbi tbi-mail"></i>mtvkri@gmail.com</a>
+      <a class="btn btn-ghost" href="tel:04343292355"><i class="tbi tbi-phone"></i>04343-292355</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="brand-foot"><img src="MTV School/MTV logo.png" alt="MTV"><div><div class="b1">M.T.V. Matric Higher Secondary School</div><div class="b2">Motivation • Target • Victory</div></div></div>
+        <p>Established 1994 under MTV Trust. Three decades of academic excellence and value-based education.</p>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="academic.html">Academic</a></li><li><a href="facility.html">Facility</a></li><li><a href="curriculum.html">Curriculum</a></li><li><a href="admission.html">Admission</a></li></ul></div>
+      <div><h4>More</h4><ul><li><a href="gallery.html">Gallery</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h4>Contact</h4><p>MTV Nagar, Varatanapalli-Kuppam Road, Krishnagiri - 635120</p><p><i class="tbi tbi-phone"></i>04343-292355<br><i class="tbi tbi-mobile"></i>9442733345, 9787097534</p><p><i class="tbi tbi-mail"></i><a href="mailto:mtvkri@gmail.com">mtvkri@gmail.com</a><br><i class="tbi tbi-mail"></i><a href="mailto:Principal@mtvschool.com">Principal@mtvschool.com</a><br><i class="tbi tbi-mail"></i><a href="mailto:Admissions@mtvschool.com">Admissions@mtvschool.com</a></p></div>
+    </div>
+    <div class="foot-bottom"><div>© 1994–2026 M.T.V. Matric Higher Secondary School. All rights reserved.</div><div>Motivation · Target · Victory</div></div>
+  </div>
+</footer>
+
+</body>
+</html>
